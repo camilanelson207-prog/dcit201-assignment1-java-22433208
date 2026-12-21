@@ -70,10 +70,31 @@ public class MoMoWallet {
         if(!newPin.matches("\\d{4}")){
             return false;
         }
+        this.pin = newPin;
         return true;
     }
+    public String getOwnerName() {
+        return ownerName;
+    }
 
+    public double getBalance() {
+        return balance;
+    }
 
+    public String getPhoneNumber() {
+        return phoneNumber;
+    }
 
+    public int getTransactionCount() {
+        return transactionCount;
+    }
+    public String getMaskedPhone(){
+        return phoneNumber.substring(0,3) + "****" + phoneNumber.substring(7);
+    }
+
+    @Override
+    public String toString(){
+            return String.format("%s (%s): GHS %.2F", ownerName, getMaskedPhone(), balance);
+    }
 }
 
