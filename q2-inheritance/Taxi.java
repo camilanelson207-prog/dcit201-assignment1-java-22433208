@@ -1,3 +1,7 @@
+// Camila Awurakua Nelson
+// 2243308
+// Question 2: Inheritance
+
 public class Taxi extends Vehicle {
     private final boolean airConditioned;
 

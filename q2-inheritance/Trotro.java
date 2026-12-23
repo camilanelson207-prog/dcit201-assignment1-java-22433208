@@ -1,3 +1,6 @@
+//Camila Awurakua Nelson
+//22433208
+//Questions 2: Inheritance
 public class Trotro extends Vehicle {
     private final String route;
 
