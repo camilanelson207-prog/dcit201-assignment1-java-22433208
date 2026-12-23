@@ -5,8 +5,8 @@
 public class Intern extends Employee {
     private static final double stipend = 1200;
 
-    public Intern(String name, String staffId, double monthlySalary){
-        super(name,staffId, monthlySalary);
+    public Intern(String name, String staffId){
+        super(name,staffId, stipend);
     }
 
     @Override

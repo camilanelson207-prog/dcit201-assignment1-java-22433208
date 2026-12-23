@@ -11,10 +11,10 @@ public class Payroll {
         }
         return total;
     }
-    public double calculateBonus(Employee e){
+    public static double calculateBonus(Employee e){
         return e.calculatePay() * 0.10;
     }
-    public double calculateBonus(Employee e, double percent){
+    public static double calculateBonus(Employee e, double percent){
         return e.calculatePay() * percent/100;
     }
     public static String describe(Employee e) {
@@ -23,7 +23,7 @@ public class Payroll {
         } else if (e instanceof CommissionEmployee c) {
             return  c.getName() + " sold GHS " + c.getSalesTotal() + " worth of goods";
         } else {
-            return  e.getName() + " is ona  fixed amount";
+            return  e.getName() + " is on a  fixed amount";
         }
     }
 }
