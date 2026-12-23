@@ -1,3 +1,6 @@
+// Camila Awurakua Nelson
+// 22433208
+// Question 4: Abstraction
 public class SmsNotification extends Notification implements  Schedulable {
 
     public SmsNotification( String recipient, String message) {

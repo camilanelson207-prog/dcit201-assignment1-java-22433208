@@ -11,18 +11,20 @@ public abstract class Notification {
         this.message = message;
     }
 
-    public String getChannel() {
+    public String getRecipient(){
+        return recipient;
+    }
+    public String getMessage(){
+        return message;
     }
 
-    public boolean isValidRecipient() {
-    }
+    public abstract String getChannel();
 
-    public double getCost() {
-    }
+    public abstract boolean isValidRecipient();
+
+    public abstract double getCost();
 
     public final String send() {
-        String result;
-
         if (!isValidRecipient()) {
             return "FAILED [" + getChannel() + "]: invalid recipient ' " + recipient + "' ";
         }
