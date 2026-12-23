@@ -94,7 +94,7 @@ public class MoMoWallet {
 
     @Override
     public String toString(){
-            return String.format("%s (%s): GHS %.2F", ownerName, getMaskedPhone(), balance);
+            return String.format("%s (%s): GHS %.2f", ownerName, getMaskedPhone(), balance);
     }
 }
 

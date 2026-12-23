@@ -1,3 +1,6 @@
+// Camila Awurakua Nelson
+// 22433208
+// Question 1: Encapsulation
 public class WalletTest {
     public static void main(String[] args){
         MoMoWallet Jessica = new MoMoWallet( "Jessica Neves", "0506332441", "2234");
@@ -13,13 +16,13 @@ public class WalletTest {
         System.out.println("Balance:    " + Jessica.getBalance());
 
         System.out.println("Transfer 25:    "+ Jessica.transfer(Alessandra, 25, "2234"));
-        System.out.println("Jessica's Balalnce now:     " + Jessica.getBalance());
+        System.out.println("Jessica's Balance now:     " + Jessica.getBalance());
         System.out.println(" Alessandra's balance now   " + Alessandra.getBalance());
 
         System.out.println("Alessandra Withdraw 100 (more than balance):    " + Alessandra.withdraw(100,"1040"));
 
         System.out.println("Deposit 6000:    " + Jessica.deposit(6000));
-        System.out.println("Withdraw 4901 (exceeds daily limit):     " + Jessica.withdraw(4901, "1818"));
+        System.out.println("Withdraw 4901 (exceeds daily limit):     " + Jessica.withdraw(4901, "2234"));
 
         System.out.println("Change 2234 -> 1818:       " + Jessica.changePin("2234", "1818"));
 
